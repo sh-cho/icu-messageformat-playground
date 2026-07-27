@@ -3,7 +3,7 @@
 # Build: docker build -f Dockerfile.native -t icu-playground:native .
 
 # --- 1. Frontend: build the React bundle into src/main/resources/static ---------
-FROM node:26-bookworm@sha256:35d3b83382381e0e2f1d066b98aba486a4fab481a241c7516389635b88d927c1 AS frontend
+FROM node:26-bookworm@sha256:219fc9da91e7f29a9f32290ff598cdf8886fd68f421ff515c8f93434da39a271 AS frontend
 # Node 26 no longer bundles corepack; install it to honor the pnpm pin.
 RUN npm install -g corepack && corepack enable
 WORKDIR /src
