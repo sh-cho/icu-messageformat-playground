@@ -19,7 +19,7 @@ jobs:
       # test` builds the frontend too (processResources -> buildFrontend).
       - uses: jdx/mise-action@e6a8b3978addb5a52f2b4cd9d91eafa7f0ab959d # v4.2.0
       # Cache ~/.gradle + the build cache across runs so PRs skip re-fetch/re-run.
-      - uses: gradle/actions/setup-gradle@3f131e8634966bd73d06cc69884922b02e6faf92 # v6.2.0
+      - uses: gradle/actions/setup-gradle@9c971963bec38e04b3d30dcc455b5382be2fdbfb # v6.3.0
       - run: ./gradlew test --no-daemon --stacktrace
 
   # Smoke-build the JVM image so a broken Dockerfile / AppCDS step fails the PR. Native
